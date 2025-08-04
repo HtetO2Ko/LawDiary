@@ -1,0 +1,1 @@
+enum TableHeaderType { diary, history }
